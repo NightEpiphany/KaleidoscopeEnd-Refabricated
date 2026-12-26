@@ -14,4 +14,4 @@ pluginManagement {
 }
 
 // Title for the project
-rootProject.name = "KE-26.3-fabric"
+rootProject.name = "KE-26.4.1-fabric"

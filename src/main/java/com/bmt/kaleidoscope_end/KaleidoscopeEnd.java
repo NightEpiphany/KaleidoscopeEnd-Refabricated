@@ -6,10 +6,10 @@ import com.bmt.kaleidoscope_end.event.KEExtraLootTableDrop;
 import com.bmt.kaleidoscope_end.event.KEPlayerEvents;
 import com.bmt.kaleidoscope_end.init.*;
 import com.bmt.kaleidoscope_end.worldgen.KEWorldgen;
-import fuzs.forgeconfigapiport.fabric.api.v5.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.api.v6.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.fml.config.ModConfig;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
-import net.neoforged.fml.config.ModConfig;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -19,7 +19,7 @@ public final class KaleidoscopeEnd implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        ConfigRegistry.INSTANCE.register(MOD_ID, ModConfig.Type.COMMON, MainConfig.SPEC);
+        ConfigRegistry.INSTANCE.register(MOD_ID, ModConfig.Type.LOCAL, MainConfig.SPEC);
         KEEffects.registerEffects();
         KEFoods.init();
         KEConsumables.init();

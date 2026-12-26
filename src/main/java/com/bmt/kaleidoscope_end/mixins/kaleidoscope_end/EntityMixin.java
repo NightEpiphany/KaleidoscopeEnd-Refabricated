@@ -24,7 +24,7 @@ public abstract class EntityMixin {
         }
     }
 
-    @WrapOperation(method = "updateSwimming", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isInWater()Z"))
+    @WrapOperation(method = "updateSwimming", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isInSwimmableLiquid()Z"))
     private boolean kaleidoscope_end$isInWater(Entity instance, Operation<Boolean> original) {
         if ((Object) this instanceof Player player && player.hasEffect(KEEffects.DREAM)) {
             return true;
@@ -32,12 +32,12 @@ public abstract class EntityMixin {
         return original.call(instance);
     }
 
-    @WrapOperation(method = "updateSwimming", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isUnderWater()Z"))
-    private boolean kaleidoscope_end$isUnderWater(Entity instance, Operation<Boolean> original) {
+    @WrapOperation(method = "updateSwimming", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isEyeInFluid(Lnet/minecraft/tags/TagKey;)Z"))
+    private boolean kaleidoscope_end$isUnderWater(Entity instance, TagKey<Fluid> type, Operation<Boolean> original) {
         if ((Object) this instanceof Player player && player.hasEffect(KEEffects.DREAM)) {
             return true;
         }
-        return original.call(instance);
+        return original.call(instance, type);
     }
 
     @WrapOperation(method = "updateSwimming", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/material/FluidState;is(Lnet/minecraft/tags/TagKey;)Z"))
@@ -48,7 +48,7 @@ public abstract class EntityMixin {
         return original.call(instance, tagKey);
     }
 
-    @WrapOperation(method = "isVisuallyCrawling", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isInWater()Z"))
+    @WrapOperation(method = "isVisuallyCrawling", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;isInSwimmableLiquid()Z"))
     private boolean kaleidoscope_end$isVisuallyInWater(Entity instance, Operation<Boolean> original) {
         if ((Object) this instanceof Player player && player.hasEffect(KEEffects.DREAM)) {
             return true;

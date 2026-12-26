@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import org.jetbrains.annotations.Nullable;
+import org.jspecify.annotations.NonNull;
 
 import java.util.Set;
 
@@ -24,7 +25,7 @@ public class KECropBlockBase extends CropBlock {
     }
 
     @Override
-    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+    protected @NonNull InteractionResult useWithoutItem(BlockState state, @NonNull Level level, @NonNull BlockPos pos, @NonNull Player player, @NonNull BlockHitResult hitResult) {
         if (state.getBlock() instanceof CropBlock cropBlock && cropBlock.isMaxAge(state)) {
             getHandHarvestItem(state, level, pos, null, player, ItemStack.EMPTY);
             level.playSound(null, pos, SoundEvents.CROP_BREAK, SoundSource.BLOCKS, 1.0F, 1.0F);
@@ -45,7 +46,7 @@ public class KECropBlockBase extends CropBlock {
                     popResource(level, pos, itemStack);
                 }
             });
-            state.spawnAfterBreak(serverLevel, pos, tool, true);
+            state.spawnAfterBreak(serverLevel, pos, tool, true, null);
         }
     }
 }

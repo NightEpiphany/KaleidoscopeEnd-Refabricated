@@ -5,7 +5,7 @@ import com.bmt.kaleidoscope_end.init.KETags;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import net.minecraft.core.Holder;
-import net.minecraft.core.RegistryAccess;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
@@ -29,7 +29,7 @@ import java.util.List;
 @Mixin(EnchantmentMenu.class)
 public abstract class EnchantmentMenuMixin {
     @Shadow
-    protected abstract List<EnchantmentInstance> getEnchantmentList(RegistryAccess access, ItemStack itemStack, int slot, int enchantmentCost);
+    protected abstract List<EnchantmentInstance> getEnchantmentList(HolderGetter.Provider access, ItemStack itemStack, int slot, int enchantmentCost);
 
     @Shadow
     @Final
@@ -47,7 +47,7 @@ public abstract class EnchantmentMenuMixin {
     private boolean kaleidoscope$calling = false;
 
     @Inject(method = "getEnchantmentList", at = @At("RETURN"), cancellable = true)
-    private void modifyEnchantments(RegistryAccess access, ItemStack itemStack, int slot, int enchantmentCost, CallbackInfoReturnable<List<EnchantmentInstance>> cir) {
+    private void modifyEnchantments(HolderGetter.Provider access, ItemStack itemStack, int slot, int enchantmentCost, CallbackInfoReturnable<List<EnchantmentInstance>> cir) {
 
         if (kaleidoscope$calling) return;
 

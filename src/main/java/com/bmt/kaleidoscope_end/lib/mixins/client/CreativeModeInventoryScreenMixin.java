@@ -21,11 +21,7 @@ public abstract class CreativeModeInventoryScreenMixin {
 
     @Inject(method = "extractRenderState", at = @At("TAIL"))
     private void kaleidoscope_end$renderSectionBanners(
-            GuiGraphicsExtractor graphics,
-            int mouseX,
-            int mouseY,
-            float a,
-            CallbackInfo ci
+            GuiGraphicsExtractor graphics, CallbackInfo ci
     ) {
         CreativeSectionRenderer.render(
                 (CreativeModeInventoryScreen) (Object) this,

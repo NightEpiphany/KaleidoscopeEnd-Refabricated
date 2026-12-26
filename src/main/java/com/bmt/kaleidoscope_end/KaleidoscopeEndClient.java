@@ -5,12 +5,30 @@ import com.bmt.kaleidoscope_end.init.KEBlockEntities;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
-import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.client.core.registries.ClientRegistries;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.entity.BlockEntity;
+
+import java.util.Objects;
 
 @Environment(EnvType.CLIENT)
 public final class KaleidoscopeEndClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        BlockEntityRenderers.register(KEBlockEntities.DRAGON_EGG_SHELL, DragonEggShellBlockEntityRenderer::new);
+        register(DragonEggShellBlockEntityRenderer::new);
+    }
+
+    @SuppressWarnings("NullableProblems")
+    private static <T extends BlockEntity, S extends BlockEntityRenderState> void register(final BlockEntityRendererProvider<T, S> renderer) {
+        Registry.register(BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
+                ResourceKey.create(ClientRegistries.BLOCK_ENTITY_RENDERER, Objects.requireNonNull(
+                        BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(KEBlockEntities.DRAGON_EGG_SHELL),
+                        () -> "Unregistered block entity type: " + KEBlockEntities.DRAGON_EGG_SHELL)),
+                renderer);
     }
 }

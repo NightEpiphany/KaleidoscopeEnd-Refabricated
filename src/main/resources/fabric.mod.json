@@ -30,10 +30,10 @@
       "kaleidoscope_lib.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.18",
-		"minecraft": "~26.3",
-		"java": ">=21",
-		"fabric-api": "*",
-		"kaleidoscope_cookery": ">=1.4.1.6"
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": ">=0.169",
+		"kaleidoscope_cookery": ">=1.8.0"
 	}
 }
