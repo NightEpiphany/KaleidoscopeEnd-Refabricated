@@ -1,26 +1,22 @@
 package com.bmt.kaleidoscope_end.init;
 
 import com.bmt.kaleidoscope_end.KaleidoscopeEnd;
-import com.bmt.kaleidoscope_end.item.DragonBreathBucket;
-import com.bmt.kaleidoscope_end.item.DragonDustItem;
-import com.bmt.kaleidoscope_end.item.DragonEggShellBlockItem;
-import com.bmt.kaleidoscope_end.item.DragonToothKnifeItem;
-import com.bmt.kaleidoscope_end.item.KEBlockItem;
-import com.bmt.kaleidoscope_end.item.ShulkerShellFoodItem;
+import com.bmt.kaleidoscope_end.item.*;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.BowlFoodOnlyItem;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.FoodWithEffectsItem;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 
 public final class KEItem {
     public static DragonToothKnifeItem DRAGON_TOOTH_KNIFE;
+    public static DragonToothSickleItem DRAGON_TOOTH_SICKLE;
     public static Item ENDER_MINT;
+    public static Item VOID_LUNCH_BAG;
     public static Item VOID_CONCH;
     public static Item DRAGON_DUST;
     public static Item DRAGON_TOOTH;
@@ -73,7 +69,9 @@ public final class KEItem {
 
     public static synchronized void registerItems() {
         DRAGON_TOOTH_KNIFE = new DragonToothKnifeItem(properties("dragon_tooth_knife"));
+        DRAGON_TOOTH_SICKLE = new DragonToothSickleItem(properties("dragon_tooth_sickle"));
         ENDER_MINT = new KEBlockItem(KEBlocks.ENDER_MINT, properties("ender_mint"));
+        VOID_LUNCH_BAG = new VoidLunchBagItem(properties("void_lunch_bag"));
         VOID_CONCH = new Item(properties("void_conch"));
         DRAGON_DUST = new DragonDustItem(properties("dragon_dust"));
         DRAGON_BREATH_POPPING_CANDY = new Item(properties("dragon_breath_popping_candy").food(KEFoods.DRAGON_BREATH_POPPING_CANDY, KEConsumables.DRAGON_BREATH_POPPING_CANDY));
@@ -122,7 +120,9 @@ public final class KEItem {
         DRAGON_BREATH_BUCKET_ITEM = new DragonBreathBucket(properties("dragon_breath_bucket"));
 
         register("dragon_tooth_knife", DRAGON_TOOTH_KNIFE);
+        register("dragon_tooth_sickle", DRAGON_TOOTH_SICKLE);
         register("ender_mint", ENDER_MINT);
+        register("void_lunch_bag", VOID_LUNCH_BAG);
         register("void_conch", VOID_CONCH);
         register("dragon_dust", DRAGON_DUST);
         register("dragon_tooth", DRAGON_TOOTH);

@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "Калейдоскоп: Энд — Пересборка",
   "modmenu.descriptionTranslation.kaleidoscope_end": "Еда с привкусом Энда для мода Kaleidoscope Cookery!",
   "itemGroup.kaleidoscope_end_foods": "Калейдоскоп: Энд",
-
+  "item.kaleidoscope_end.void_lunch_bag": "Обеденная сумка Пустоты",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "Хранит неограниченное количество еды и зелий",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "Шанс не потратить еду при употреблении",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "Серп из драконьего зуба",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "Собирает связанные посевы и даёт дополнительный дроп",
   "item.kaleidoscope_end.dragon_tooth_knife": "Клинок дракона",
 
   "item.kaleidoscope_end.void_conch": "Раковина пустоты",

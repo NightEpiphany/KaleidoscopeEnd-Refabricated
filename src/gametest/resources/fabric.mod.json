@@ -2,11 +2,12 @@
   "schemaVersion": 1,
   "id": "kaleidoscope_end_test",
   "version": "1.0.0",
-  "name": "Kaleidoscope End Worldgen Tests",
+  "name": "Kaleidoscope End Game Tests",
   "environment": "*",
   "entrypoints": {
     "fabric-gametest": [
-      "com.bmt.kaleidoscope_end.worldgen.SuspiciousEndStoneGameTests"
+      "com.bmt.kaleidoscope_end.worldgen.SuspiciousEndStoneGameTests",
+      "com.bmt.kaleidoscope_end.item.ItemGameTests"
     ]
   },
   "depends": {

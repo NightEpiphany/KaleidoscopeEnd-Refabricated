@@ -22,6 +22,8 @@ public final class KECreativeTabs {
     private static final Identifier SECTION_BANNER = KaleidoscopeEnd.id("textures/tab/end_banner.png");
     private static final Set<String> OTHER_ITEM_IDS = Set.of(
             "dragon_tooth_knife",
+            "dragon_tooth_sickle",
+            "void_lunch_bag",
             "void_conch",
             "dragon_dust",
             "dragon_tooth",
@@ -73,13 +75,14 @@ public final class KECreativeTabs {
                 FabricCreativeModeTab.builder()
                         .title(Component.translatable("itemGroup.kaleidoscope_end_foods"))
                         .icon(() -> BuiltInRegistries.ITEM.getValue(MAIN_ICON_ID).getDefaultInstance())
-                        .displayItems((par, baseOutput) -> {
+                        .displayItems((_, baseOutput) -> {
                             CreativeModeTab.Output output = (stack, visibility) -> {
                                 baseOutput.accept(stack, visibility);
                                 CreativeTabSections.registerItem(sectionFor(stack), stack.getItem());
                             };
-
+                            output.accept(KEItem.VOID_LUNCH_BAG);
                             output.accept(KEItem.DRAGON_TOOTH_KNIFE);
+                            output.accept(KEItem.DRAGON_TOOTH_SICKLE);
                             output.accept(KEItem.VOID_CONCH);
                             output.accept(KEItem.DRAGON_DUST);
                             output.accept(KEItem.DRAGON_TOOTH);

@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "Caleidoscopio: End — Rehecho",
   "modmenu.descriptionTranslation.kaleidoscope_end": "¡Trae comidas con sabor del End al mod Kaleidoscope Cookery!",
   "itemGroup.kaleidoscope_end_foods": "Caleidoscopio: End",
-
+  "item.kaleidoscope_end.void_lunch_bag": "Bolsa de almuerzo del Vacío",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "Almacena comida y pociones sin límite",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "Posibilidad de no consumir comida al comer",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "Hoz de diente de dragón",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "Cosecha cultivos conectados y otorga botines adicionales",
   "item.kaleidoscope_end.dragon_tooth_knife": "Hoja del Dragón",
 
   "item.kaleidoscope_end.void_conch": "Caracola del Vacío",

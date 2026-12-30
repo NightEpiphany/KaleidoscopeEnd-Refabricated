@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "Caleidoscópio: End — Refeito",
   "modmenu.descriptionTranslation.kaleidoscope_end": "Traz comidas com sabor do End para o mod Kaleidoscope Cookery!",
   "itemGroup.kaleidoscope_end_foods": "Caleidoscópio: End",
-
+  "item.kaleidoscope_end.void_lunch_bag": "Lancheira do Vazio",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "Armazena comida e poções sem limite",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "Chance de não consumir comida ao comer",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "Foice de dente de dragão",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "Colhe plantações conectadas e concede drops extras",
   "item.kaleidoscope_end.dragon_tooth_knife": "Lâmina do Dragão",
 
   "item.kaleidoscope_end.void_conch": "Concha do Vazio",

@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "삼라물: 엔드 - 재직",
   "modmenu.descriptionTranslation.kaleidoscope_end": "삼라 키친 모드에 엔드 풍미의 음식을 선사합니다!",
   "itemGroup.kaleidoscope_end_foods": "삼라물: 엔드",
-
+  "item.kaleidoscope_end.void_lunch_bag": "공허 도시락 가방",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "음식과 물약을 무제한으로 저장",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "먹을 때 음식을 소모하지 않을 확률이 있음",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "용니 낫",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "연결된 작물을 수확하고 추가 드롭을 제공",
   "item.kaleidoscope_end.dragon_tooth_knife": "용의 이빨 칼",
 
   "item.kaleidoscope_end.void_conch": "공허 소라",

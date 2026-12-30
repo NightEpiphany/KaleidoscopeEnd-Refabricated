@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "森罗物语：末地-重织",
   "modmenu.descriptionTranslation.kaleidoscope_end": "为森罗厨房模组带来末地风味的美食！",
   "itemGroup.kaleidoscope_end_foods": "森罗物语：末地",
-
+  "item.kaleidoscope_end.dragon_tooth_sickle": "龙牙镰刀",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "收割相连的成熟作物，平均增加 25% 的收获",
+  "item.kaleidoscope_end.void_lunch_bag": "虚空饭袋",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "可以收纳无限的食物与药水",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "进食时有 25% 概率保留食物，并根据饥饿值与饱和度获得虚空侵蚀",
   "item.kaleidoscope_end.dragon_tooth_knife": "龙之刃",
 
   "item.kaleidoscope_end.void_conch": "虚空海螺",

@@ -1,0 +1,23 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "kaleidoscope_end:void_lunch_bag_contents",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "kaleidoscope_end:item/void_lunch_bag_filled"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "kaleidoscope_cookery:transmutation_lunch_bag/has_food",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "kaleidoscope_end:item/void_lunch_bag_filled"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "kaleidoscope_end:item/void_lunch_bag"
+      }
+    }
+  }
+}

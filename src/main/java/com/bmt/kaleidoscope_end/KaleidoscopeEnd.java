@@ -3,6 +3,7 @@ package com.bmt.kaleidoscope_end;
 import com.bmt.kaleidoscope_end.config.MainConfig;
 import com.bmt.kaleidoscope_end.event.ChorusFlowerInteractionHandler;
 import com.bmt.kaleidoscope_end.event.KEExtraLootTableDrop;
+import com.bmt.kaleidoscope_end.event.KELeftClickEvent;
 import com.bmt.kaleidoscope_end.event.KEPlayerEvents;
 import com.bmt.kaleidoscope_end.init.*;
 import com.bmt.kaleidoscope_end.worldgen.KEWorldgen;
@@ -25,6 +26,7 @@ public final class KaleidoscopeEnd implements ModInitializer {
         KEConsumables.init();
         KEBlocks.registerBlocks();
         KEBlockEntities.registerBlockEntities();
+        KEDataComponents.init();
         KEItem.registerItems();
         KETeacupRegistry.init();
         KEFoodBiteRegistry.init();
@@ -34,6 +36,8 @@ public final class KaleidoscopeEnd implements ModInitializer {
         KEPlayerEvents.register();
         KEExtraLootTableDrop.register();
         KEWorldgen.register();
+
+        KELeftClickEvent.register();
         LOGGER.info("Kaleidoscope End Initialized");
     }
 

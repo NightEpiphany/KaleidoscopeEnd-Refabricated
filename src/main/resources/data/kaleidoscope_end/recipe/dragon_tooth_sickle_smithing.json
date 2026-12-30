@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "kaleidoscope_end:dragon_tooth",
+  "base": "kaleidoscope_cookery:sickle",
+  "result": {
+    "id":  "kaleidoscope_end:dragon_tooth_sickle"
+  },
+  "template": "kaleidoscope_end:ender_dragon_smithing_template"
+}

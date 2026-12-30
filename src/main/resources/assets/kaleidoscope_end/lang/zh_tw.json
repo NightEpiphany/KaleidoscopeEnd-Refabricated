@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "森羅物語：末地-重織",
   "modmenu.descriptionTranslation.kaleidoscope_end": "為森羅廚房模組帶來末地風味的美食！",
   "itemGroup.kaleidoscope_end_foods": "森羅物語：末地",
-
+  "item.kaleidoscope_end.void_lunch_bag": "虛空午餐袋",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "可儲存無限量的食物與藥水",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "進食時有機率不消耗食物",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "龍牙鐮刀",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "收穫相連的作物並給予額外掉落物",
   "item.kaleidoscope_end.dragon_tooth_knife": "龍之刃",
 
   "item.kaleidoscope_end.void_conch": "虛空海螺",

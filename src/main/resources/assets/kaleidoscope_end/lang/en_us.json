@@ -4,7 +4,11 @@
   "itemGroup.kaleidoscope_end_foods": "Kaleidoscope: End",
   "section.kaleidoscope_end.foods": "Foods",
   "section.kaleidoscope_end.others": "Other Items",
-
+  "item.kaleidoscope_end.void_lunch_bag": "Void Lunch Bag",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "Stores unlimited food and potions",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "25% chance to keep food after eating. Hunger and saturation determine Void Erosion duration",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "Dragon Tooth Sickle",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "Harvests connected mature crops with 25% more drops on average",
   "item.kaleidoscope_end.dragon_tooth_knife": "Dragon's Tooth Knife",
 
   "item.kaleidoscope_end.void_conch": "Void Conch",

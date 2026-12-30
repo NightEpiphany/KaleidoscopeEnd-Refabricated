@@ -2,7 +2,11 @@
   "modmenu.nameTranslation.kaleidoscope_end": "森羅物語ジ・エンド：再構築",
   "modmenu.descriptionTranslation.kaleidoscope_end": "森羅キッチンモッドにエンド風味の美食をお届け！",
   "itemGroup.kaleidoscope_end_foods": "森羅物語ジ・エンド",
-
+  "item.kaleidoscope_end.void_lunch_bag": "ヴォイドランチバッグ",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line1": "食料とポーションを無制限に収納できる",
+  "tooltip.kaleidoscope_end.void_lunch_bag.line2": "食事時に食料を消費しない確率あり",
+  "item.kaleidoscope_end.dragon_tooth_sickle": "ドラゴントゥースシックル",
+  "tooltip.kaleidoscope_end.dragon_tooth_sickle": "つながった作物を収穫し、追加のドロップを与える",
   "item.kaleidoscope_end.dragon_tooth_knife": "ドラゴンの牙の刃",
 
   "item.kaleidoscope_end.void_conch": "ヴォイドコンク",

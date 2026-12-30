@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "kaleidoscope_end:void_conch",
+  "base": "kaleidoscope_cookery:transmutation_lunch_bag",
+  "result": {
+    "id":  "kaleidoscope_end:void_lunch_bag"
+  },
+  "template": "kaleidoscope_end:ender_dragon_smithing_template"
+}
